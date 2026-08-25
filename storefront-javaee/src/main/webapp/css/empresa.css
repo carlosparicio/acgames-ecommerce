@@ -1,0 +1,141 @@
+/* =========================
+   Empresa
+   ========================= */
+
+.empresa-hero {
+    padding: 1rem 0;
+}
+
+.empresa-panel {
+    height: 100%;
+    padding: 1.75rem;
+    border-radius: var(--ac-radius);
+    background: linear-gradient(135deg, #171a23 0%, #2a1016 100%);
+    color: #ffffff;
+    box-shadow: var(--ac-shadow);
+}
+
+.empresa-panel h2 {
+    color: #ffffff;
+    margin-bottom: 1rem;
+}
+
+.empresa-panel ul {
+    padding-left: 1.2rem;
+    margin-bottom: 0;
+}
+
+.empresa-panel li {
+    margin-bottom: 0.75rem;
+    color: #d9dce5;
+}
+
+.empresa-panel strong {
+    color: var(--ac-gold);
+}
+
+.timeline-ac {
+    position: relative;
+    display: grid;
+    gap: 1.25rem;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 1rem;
+    padding: 1.4rem;
+    border-radius: var(--ac-radius);
+    background: #ffffff;
+    border: 1px solid var(--ac-border);
+    box-shadow: 0 8px 24px rgba(15, 17, 23, 0.08);
+}
+
+.timeline-year {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--ac-primary), var(--ac-primary-dark));
+    color: #ffffff;
+    font-weight: 900;
+    box-shadow: 0 8px 20px rgba(177, 18, 38, 0.25);
+}
+
+.timeline-item h3 {
+    color: var(--ac-primary);
+    font-size: 1.25rem;
+}
+
+.timeline-item p {
+    margin-bottom: 0;
+    color: #4e5563;
+}
+
+.empresa-card h3 {
+    color: var(--ac-primary);
+}
+
+.ac-accordion .accordion-item {
+    border: 1px solid var(--ac-border);
+    border-radius: var(--ac-radius);
+    overflow: hidden;
+    margin-bottom: 1rem;
+    box-shadow: 0 8px 24px rgba(15, 17, 23, 0.06);
+}
+
+.ac-accordion .accordion-button {
+    font-weight: 800;
+    color: #171a23;
+}
+
+.ac-accordion .accordion-button:not(.collapsed) {
+    background: linear-gradient(90deg, #171a23 0%, #2a1016 100%);
+    color: #ffffff;
+}
+
+.ac-accordion .accordion-button:focus {
+    border-color: var(--ac-primary);
+    box-shadow: 0 0 0 0.2rem rgba(177, 18, 38, 0.18);
+}
+
+.org-card {
+    height: 100%;
+    padding: 1.4rem;
+    border-radius: var(--ac-radius);
+    background: #ffffff;
+    border: 1px solid var(--ac-border);
+    box-shadow: 0 8px 24px rgba(15, 17, 23, 0.08);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.org-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 34px rgba(15, 17, 23, 0.16);
+}
+
+.org-card span {
+    display: block;
+    margin-bottom: 0.6rem;
+    color: var(--ac-primary);
+    font-weight: 900;
+    font-size: 1.05rem;
+}
+
+.org-card p {
+    margin-bottom: 0;
+    color: #4e5563;
+}
+
+@media (max-width: 768px) {
+    .timeline-item {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline-year {
+        width: 72px;
+        height: 72px;
+    }
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Administración - ACGames.com</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="icon" href="img/favicon.png" type="image/png">
+</head>
+
+<body data-page="login">
+    <main class="login-wrapper">
+        <section class="login-card" aria-labelledby="titulo-login">
+            <p class="login-eyebrow">Panel privado</p>
+            <h1 id="titulo-login"><span class="brand-red">AC</span>Games.com</h1>
+            <p class="text-muted">Acceso exclusivo para administradores de la tienda.</p>
+
+            <form id="form-login" class="mt-4">
+                <div class="mb-3">
+                    <label for="login-usuario" class="form-label">Usuario</label>
+                    <input type="text" class="form-control" id="login-usuario" name="usuario" maxlength="32" required autocomplete="username">
+                </div>
+
+                <div class="mb-3">
+                    <label for="login-clave" class="form-label">Contraseña</label>
+                    <input type="password" class="form-control" id="login-clave" name="clave" required autocomplete="current-password">
+                </div>
+
+                <div id="mensaje-login" class="alert d-none" role="alert"></div>
+
+                <button type="submit" class="btn btn-primary w-100">Entrar a administración</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="js/libphp.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+
+</html>

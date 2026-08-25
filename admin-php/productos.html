@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Productos - ACGames.com</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="icon" href="img/favicon.png" type="image/png">
+</head>
+
+<body data-page="productos">
+    <mi-cabecera-admin></mi-cabecera-admin>
+
+    <main class="container my-4">
+        <div class="d-flex flex-column flex-md-row justify-content-between gap-3 align-items-md-center">
+            <div>
+                <h1>Productos</h1>
+                <p class="lead">Modifica el catálogo y da de alta nuevos productos.</p>
+            </div>
+            <button type="button" class="btn btn-primary" id="nuevo-producto">Nuevo producto</button>
+        </div>
+
+        <div id="mensaje-productos" class="alert d-none" role="alert"></div>
+
+        <section id="formulario-producto" class="bloque-formulario d-none" aria-labelledby="titulo-form-producto">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h2 id="titulo-form-producto" class="h4 mb-0">Producto</h2>
+                <button type="button" class="btn btn-outline-secondary" id="cerrar-form-producto">Cerrar</button>
+            </div>
+
+            <form id="form-producto" class="row g-3">
+                <input type="hidden" id="producto-codigo" name="codigo">
+                <div class="col-md-3 d-none" id="grupo-producto-codigo-visible">
+                    <label for="producto-codigo-visible" class="form-label">Código</label>
+                    <input type="text" id="producto-codigo-visible" class="form-control" disabled>
+                </div>
+
+                <div class="col-md-6">
+                    <label for="producto-nombre" class="form-label">Nombre</label>
+                    <input type="text" id="producto-nombre" name="nombre" class="form-control" maxlength="64" required>
+                </div>
+
+                <div class="col-md-3">
+                    <label for="producto-precio" class="form-label">Precio</label>
+                    <input type="number" id="producto-precio" name="precio" class="form-control" min="0" step="0.01" required>
+                </div>
+
+                <div class="col-md-3">
+                    <label for="producto-existencias" class="form-label">Existencias</label>
+                    <input type="number" id="producto-existencias" name="existencias" class="form-control" min="0" step="1" required>
+                </div>
+
+                <div class="col-md-8">
+                    <label for="producto-descripcion" class="form-label">Descripción</label>
+                    <input type="text" id="producto-descripcion" name="descripcion" class="form-control" maxlength="255" required>
+                </div>
+
+                <div class="col-md-4">
+                    <label for="producto-categoria" class="form-label">Categoría</label>
+                    <select id="producto-categoria" name="categoria" class="form-select" required>
+                        <option value="">Selecciona una categoría</option>
+                    </select>
+                </div>
+
+                <div class="col-md-12">
+                    <label for="producto-imagen" class="form-label">Imagen</label>
+                    <input type="text" id="producto-imagen" name="imagen" class="form-control" maxlength="255" placeholder="ac-mirage.jpg">
+                </div>
+
+                <div class="col-12">
+                    <button type="submit" class="btn btn-primary">Guardar producto</button>
+                </div>
+            </form>
+        </section>
+
+        <div class="table-responsive mt-4">
+            <table class="table table-hover align-middle tabla-admin">
+                <thead>
+                    <tr>
+                        <th>Código</th>
+                        <th>Producto</th>
+                        <th>Categoría</th>
+                        <th>Precio</th>
+                        <th>Existencias</th>
+                        <th>Imagen</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="cuerpo-productos"></tbody>
+            </table>
+        </div>
+    </main>
+
+    <mi-pie-admin></mi-pie-admin>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/libphp.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+
+</html>

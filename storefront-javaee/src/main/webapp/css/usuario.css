@@ -1,0 +1,109 @@
+/* =========================
+   Usuario
+   ========================= */
+
+#zona-no-login {
+    padding: 3rem 2rem;
+    background: #ffffff;
+    border: 1px solid var(--ac-border) !important;
+    border-radius: var(--ac-radius) !important;
+    box-shadow: 0 8px 24px rgba(15, 17, 23, 0.08);
+}
+
+#zona-login .border,
+#detalle-pedido {
+    background: #ffffff;
+    border: 1px solid var(--ac-border) !important;
+    border-radius: var(--ac-radius) !important;
+    box-shadow: 0 8px 24px rgba(15, 17, 23, 0.08);
+}
+
+#mensaje-bienvenida {
+    color: var(--ac-muted);
+    font-weight: 600;
+}
+
+/* =========================
+   Datos personales
+   ========================= */
+
+#zona-login input[readonly],
+#zona-login select:disabled {
+    background-color: #f8f9fc;
+    color: #343946;
+}
+
+#dato-usuario {
+    font-weight: 700;
+}
+
+/* =========================
+   Datos de pago
+   ========================= */
+
+#mensaje-pago,
+#mensaje-datos,
+#mensaje-clave {
+    margin-bottom: 0;
+}
+
+#pago-ultimos {
+    letter-spacing: 0.12em;
+    font-weight: 800;
+}
+
+#pago-numero-nuevo::placeholder {
+    color: #9aa0aa;
+}
+
+/* =========================
+   Pedidos
+   ========================= */
+
+#tabla-pedidos .btn,
+#detalle-pedido .btn {
+    margin: 0.15rem;
+}
+
+#detalle-pedido {
+    padding: 1.25rem;
+}
+
+#titulo-detalle-pedido {
+    color: var(--ac-primary);
+}
+
+/* =========================
+   Modales usuario
+   ========================= */
+
+#loginModal .modal-title,
+#registroModal .modal-title,
+#claveModal .modal-title {
+    color: #ffffff;
+}
+
+#form-registro .modal-section-title {
+    margin-top: 0.5rem;
+}
+
+/* =========================
+   Responsive usuario
+   ========================= */
+
+@media (max-width: 768px) {
+    #zona-login .d-flex.justify-content-between {
+        align-items: stretch !important;
+        gap: 1rem;
+    }
+
+    #boton-cerrar-sesion {
+        width: 100%;
+    }
+
+    #tabla-pedidos .btn,
+    #detalle-pedido .btn {
+        width: 100%;
+        margin-bottom: 0.35rem;
+    }
+}

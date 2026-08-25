@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Usuarios - ACGames.com</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="icon" href="img/favicon.png" type="image/png">
+</head>
+
+<body data-page="usuarios">
+    <mi-cabecera-admin></mi-cabecera-admin>
+
+    <main class="container my-4">
+        <h1>Usuarios</h1>
+        <p class="lead">Modifica los datos de los usuarios y activa o desactiva su acceso.</p>
+
+        <div id="mensaje-usuarios" class="alert d-none" role="alert"></div>
+
+        <section id="formulario-usuario" class="bloque-formulario d-none" aria-labelledby="titulo-form-usuario">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h2 id="titulo-form-usuario" class="h4 mb-0">Modificar usuario</h2>
+                <button type="button" class="btn btn-outline-secondary" id="cerrar-form-usuario">Cerrar</button>
+            </div>
+
+            <form id="form-usuario" class="row g-3">
+                <input type="hidden" id="usuario-codigo" name="codigo">
+
+                <div class="col-md-4">
+                    <label for="usuario-usuario" class="form-label">Usuario</label>
+                    <input type="text" id="usuario-usuario" class="form-control" readonly>
+                </div>
+
+                <div class="col-md-4">
+                    <label for="usuario-activo" class="form-label">Estado</label>
+                    <select id="usuario-activo" name="activo" class="form-select" required>
+                        <option value="">Selecciona un estado</option>
+                        <option value="1">Activo</option>
+                        <option value="0">Desactivado</option>
+                    </select>
+                </div>
+
+                <div class="col-md-4">
+                    <label for="usuario-admin" class="form-label">Tipo</label>
+                    <select id="usuario-admin" name="admin" class="form-select" required>
+                        <option value="">Selecciona un tipo</option>
+                        <option value="0">Cliente</option>
+                        <option value="1">Administrador</option>
+                    </select>
+                </div>
+
+                <div class="col-md-6">
+                    <label for="usuario-nombre" class="form-label">Nombre</label>
+                    <input type="text" id="usuario-nombre" name="nombre" class="form-control" maxlength="64" required>
+                </div>
+
+                <div class="col-md-6">
+                    <label for="usuario-apellidos" class="form-label">Apellidos</label>
+                    <input type="text" id="usuario-apellidos" name="apellidos" class="form-control" maxlength="128" required>
+                </div>
+
+                <div class="col-md-8">
+                    <label for="usuario-domicilio" class="form-label">Domicilio</label>
+                    <input type="text" id="usuario-domicilio" name="domicilio" class="form-control" maxlength="128">
+                </div>
+
+                <div class="col-md-4">
+                    <label for="usuario-telefono" class="form-label">Teléfono</label>
+                    <input type="tel" id="usuario-telefono" name="telefono" class="form-control" pattern="[0-9]{9}" maxlength="9">
+                </div>
+
+                <div class="col-md-4">
+                    <label for="usuario-poblacion" class="form-label">Población</label>
+                    <input type="text" id="usuario-poblacion" name="poblacion" class="form-control" maxlength="64">
+                </div>
+
+                <div class="col-md-4">
+                    <label for="usuario-provincia" class="form-label">Provincia</label>
+                    <input type="text" id="usuario-provincia" name="provincia" class="form-control" maxlength="32">
+                </div>
+
+                <div class="col-md-4">
+                    <label for="usuario-cp" class="form-label">Código postal</label>
+                    <input type="text" id="usuario-cp" name="cp" class="form-control" pattern="[0-9]{5}" maxlength="5">
+                </div>
+
+                <div class="col-12">
+                    <button type="submit" class="btn btn-primary">Guardar cambios</button>
+                </div>
+            </form>
+        </section>
+
+        <div class="table-responsive mt-4">
+            <table class="table table-hover align-middle tabla-admin">
+                <thead>
+                    <tr>
+                        <th>Código</th>
+                        <th>Usuario</th>
+                        <th>Nombre</th>
+                        <th>Estado</th>
+                        <th>Admin</th>
+                        <th>Teléfono</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="cuerpo-usuarios"></tbody>
+            </table>
+        </div>
+    </main>
+
+    <mi-pie-admin></mi-pie-admin>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/libphp.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+
+</html>

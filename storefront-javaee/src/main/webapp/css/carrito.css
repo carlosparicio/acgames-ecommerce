@@ -1,0 +1,85 @@
+/* =========================
+   Carrito
+   ========================= */
+
+#cart-total {
+    color: var(--ac-primary);
+    font-size: 1.35rem;
+    font-weight: 900;
+}
+
+#mensaje-carrito {
+    margin-bottom: 1.5rem;
+}
+
+#cart-items-body td {
+    vertical-align: middle;
+}
+
+#cart-items-body .cantidad-input {
+    max-width: 90px;
+}
+
+#clear-cart,
+#checkout-cart {
+    min-width: 150px;
+}
+
+/* =========================
+   Envío y pago
+   ========================= */
+
+#direccion-envio {
+    font-weight: 500;
+}
+
+#forma-pago,
+#titular-pago,
+#numero-tarjeta {
+    background-color: #ffffff;
+}
+
+#titular-pago:disabled,
+#numero-tarjeta:disabled {
+    background-color: #f1f3f6;
+    color: #7b8190;
+}
+
+/* =========================
+   Resguardo de compra
+   ========================= */
+
+#resguardo-compra {
+    background: #ffffff;
+    border: 1px solid var(--ac-border) !important;
+    border-radius: var(--ac-radius) !important;
+    box-shadow: 0 8px 24px rgba(15, 17, 23, 0.08);
+}
+
+#resguardo-compra h2 {
+    color: var(--ac-primary);
+}
+
+#contenido-resguardo h3 {
+    color: #171a23;
+    font-weight: 900;
+}
+
+#contenido-resguardo .alert-success strong {
+    color: #176b47;
+}
+
+/* =========================
+   Responsive carrito
+   ========================= */
+
+@media (max-width: 576px) {
+    #clear-cart,
+    #checkout-cart {
+        width: 100%;
+    }
+
+    #cart-total {
+        font-size: 1.2rem;
+    }
+}

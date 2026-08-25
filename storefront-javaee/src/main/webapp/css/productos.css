@@ -1,0 +1,70 @@
+/* =========================
+   Productos
+   ========================= */
+
+#mensaje-productos {
+    margin-bottom: 1.5rem;
+}
+
+#resumen-productos {
+    font-weight: 600;
+}
+
+#lista-productos .card {
+    height: 100%;
+}
+
+#lista-productos .card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+#lista-productos .card-text {
+    font-size: 0.95rem;
+}
+
+#lista-productos .quantity-input {
+    max-width: 90px;
+}
+
+#lista-productos .buy-button {
+    margin-top: 0.5rem;
+}
+
+#filtro-categoria,
+#buscador-productos {
+    background-color: #ffffff;
+}
+
+#limpiar-busqueda {
+    min-height: 45px;
+}
+
+/* =========================
+   Paginación productos
+   ========================= */
+
+#paginacion-productos {
+    gap: 0.25rem;
+}
+
+#paginacion-productos .page-link {
+    border-radius: 999px;
+    min-width: 42px;
+    text-align: center;
+}
+
+/* =========================
+   Responsive productos
+   ========================= */
+
+@media (max-width: 576px) {
+    #lista-productos .card-img-top,
+    #lista-productos .product-img {
+        height: 230px;
+    }
+
+    #limpiar-busqueda {
+        width: 100%;
+    }
+}

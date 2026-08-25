@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Empresa - ACGames.com</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+
+    <link rel="stylesheet" type="text/css" href="css/estilo.css">
+    <link rel="stylesheet" type="text/css" href="css/empresa.css">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+</head>
+
+<body>
+    <mi-cabecera></mi-cabecera>
+
+    <main class="container my-4">
+        <section class="empresa-hero mb-5">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-7">
+                    <span class="badge-platform mb-3">Especialistas en Assassin's Creed</span>
+
+                    <h1>Sobre ACGames.com</h1>
+
+                    <p class="lead">
+                        ACGames.com es una tienda online ficticia especializada en videojuegos de la saga
+                        Assassin's Creed. Nuestro objetivo es ofrecer un catálogo claro, organizado por plataformas
+                        y con una experiencia de compra sencilla, fiable y orientada al jugador.
+                    </p>
+
+                    <p>
+                        Nacimos como un pequeño proyecto universitario con una idea muy concreta: construir una tienda
+                        especializada, coherente y funcional, donde cada producto tenga sentido dentro del catálogo y
+                        donde el usuario pueda comprar, consultar sus pedidos y gestionar su cuenta sin complicaciones.
+                    </p>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="empresa-panel">
+                        <h2>Identidad</h2>
+                        <ul>
+                            <li><strong>Actividad:</strong> venta online de juegos Assassin's Creed.</li>
+                            <li><strong>Plataformas:</strong> PC, PlayStation, Xbox y Nintendo Switch.</li>
+                            <li><strong>Sede:</strong> Valencia.</li>
+                            <li><strong>Proyecto:</strong> Desarrollo de Aplicaciones Web.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h2 class="mb-4">Nuestra historia</h2>
+
+            <div class="timeline-ac">
+                <article class="timeline-item">
+                    <span class="timeline-year">2024</span>
+                    <div>
+                        <h3>La idea inicial</h3>
+                        <p>
+                            El proyecto comienza como una tienda especializada en videojuegos, con el objetivo de
+                            aplicar HTML, CSS, JavaScript, JavaEE, Servlets y MariaDB en un caso práctico realista.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline-item">
+                    <span class="timeline-year">2025</span>
+                    <div>
+                        <h3>Especialización en Assassin's Creed</h3>
+                        <p>
+                            La tienda se redefine como ACGames.com, centrada exclusivamente en la saga Assassin's Creed
+                            para conseguir una identidad más sólida y un catálogo más coherente.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline-item">
+                    <span class="timeline-year">2026</span>
+                    <div>
+                        <h3>Tienda funcional</h3>
+                        <p>
+                            El sistema incorpora productos desde base de datos, carrito, autenticación, registro,
+                            gestión de pedidos, modificación de datos y control de stock.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h2 class="mb-4">Qué hacemos</h2>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <article class="info-card empresa-card">
+                        <h3>Catálogo especializado</h3>
+                        <p>
+                            Trabajamos con una selección de títulos de Assassin's Creed organizados por plataforma,
+                            facilitando al usuario encontrar rápidamente la versión que necesita.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="col-md-4">
+                    <article class="info-card empresa-card">
+                        <h3>Compra controlada</h3>
+                        <p>
+                            El sistema comprueba las existencias antes de completar la compra y actualiza el stock
+                            automáticamente al formalizar o cancelar pedidos pendientes.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="col-md-4">
+                    <article class="info-card empresa-card">
+                        <h3>Zona de usuario</h3>
+                        <p>
+                            Cada cliente puede iniciar sesión, modificar sus datos, cambiar la contraseña, consultar
+                            pedidos, ver detalles y cancelar pedidos que todavía no han sido enviados.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h2 class="mb-4">Controles de calidad</h2>
+
+            <div class="accordion ac-accordion" id="accordionCalidad">
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="calidadUno">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseCalidadUno" aria-expanded="true"
+                            aria-controls="collapseCalidadUno">
+                            Control de catálogo y stock
+                        </button>
+                    </h3>
+                    <div id="collapseCalidadUno" class="accordion-collapse collapse show" role="region"
+                        aria-labelledby="calidadUno" data-bs-parent="#accordionCalidad">
+                        <div class="accordion-body">
+                            Los productos se cargan desde MariaDB y las existencias se validan tanto en la interfaz como
+                            en el servidor antes de registrar un pedido.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="calidadDos">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseCalidadDos" aria-expanded="false"
+                            aria-controls="collapseCalidadDos">
+                            Control de usuarios y pedidos
+                        </button>
+                    </h3>
+                    <div id="collapseCalidadDos" class="accordion-collapse collapse" role="region"
+                        aria-labelledby="calidadDos" data-bs-parent="#accordionCalidad">
+                        <div class="accordion-body">
+                            El usuario debe autenticarse para formalizar una compra. Cada pedido queda asociado a su
+                            cuenta, con importe, fecha, estado y detalle de productos.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="calidadTres">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseCalidadTres" aria-expanded="false"
+                            aria-controls="collapseCalidadTres">
+                            Control técnico
+                        </button>
+                    </h3>
+                    <div id="collapseCalidadTres" class="accordion-collapse collapse" role="region"
+                        aria-labelledby="calidadTres" data-bs-parent="#accordionCalidad">
+                        <div class="accordion-body">
+                            La aplicación separa estructura HTML, estilos CSS, lógica JavaScript y lógica de servidor
+                            mediante Servlets, JavaBeans y acceso a base de datos con PreparedStatement.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h2 class="mb-4">Organización interna</h2>
+
+            <div class="row g-4">
+                <div class="col-md-3 col-sm-6">
+                    <div class="org-card">
+                        <span>Catálogo</span>
+                        <p>Gestión de productos, plataformas, precios e imágenes.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="org-card">
+                        <span>Atención al cliente</span>
+                        <p>Soporte, contacto, datos de usuario y seguimiento de pedidos.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="org-card">
+                        <span>Logística</span>
+                        <p>Control de stock, pedidos pendientes, cancelados y entregados.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="org-card">
+                        <span>Desarrollo web</span>
+                        <p>Mantenimiento de la aplicación JavaEE y la base de datos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section text-center">
+            <h2>Una tienda pequeña, especializada y bien organizada</h2>
+            <p>
+                ACGames.com apuesta por un catálogo concreto, una navegación clara y una experiencia de compra
+                controlada desde el primer producto hasta la gestión del pedido.
+            </p>
+            <a href="productos.html" class="btn btn-primary">
+                Ver catálogo
+            </a>
+        </section>
+    </main>
+
+    <mi-pie-pagina></mi-pie-pagina>
+
+    <script src="js/cabecera.js"></script>
+    <script src="js/pie.js"></script>
+    <script src="js/traductor.js"></script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

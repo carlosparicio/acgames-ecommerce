@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Productos - ACGames.com</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+
+    <link rel="stylesheet" type="text/css" href="css/estilo.css">
+    <link rel="stylesheet" type="text/css" href="css/productos.css">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+</head>
+
+<body>
+    <mi-cabecera></mi-cabecera>
+
+    <main class="container my-4">
+        <h1 class="mb-4 text-center">Catálogo de productos</h1>
+
+        <div class="row g-3 mb-4 align-items-end">
+            <div class="col-md-4">
+                <label for="filtro-categoria" class="form-label">Filtrar por plataforma:</label>
+                <select id="filtro-categoria" class="form-select">
+                    <option value="0">Todas</option>
+                    <option value="1">PC</option>
+                    <option value="2">PlayStation</option>
+                    <option value="3">Xbox</option>
+                    <option value="4">Nintendo Switch</option>
+                </select>
+            </div>
+
+            <div class="col-md-6">
+                <label for="buscador-productos" class="form-label">Buscar producto:</label>
+                <input type="search" id="buscador-productos" class="form-control"
+                    placeholder="Buscar por nombre o descripción">
+            </div>
+
+            <div class="col-md-2">
+                <button type="button" id="limpiar-busqueda" class="btn btn-outline-danger w-100">
+                    Limpiar
+                </button>
+            </div>
+        </div>
+
+        <div id="mensaje-productos" class="alert alert-info">
+            Cargando productos...
+        </div>
+
+        <div id="resumen-productos" class="mb-3 text-muted" style="display: none;"></div>
+
+        <div id="lista-productos" class="row g-4">
+        </div>
+
+        <nav class="mt-4" aria-label="Paginación de productos">
+            <ul id="paginacion-productos" class="pagination justify-content-center">
+            </ul>
+        </nav>
+    </main>
+
+    <mi-pie-pagina></mi-pie-pagina>
+
+    <script src="js/cabecera.js"></script>
+    <script src="js/pie.js"></script>
+    <script src="js/productos.js"></script>
+    <script src="js/traductor.js"></script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

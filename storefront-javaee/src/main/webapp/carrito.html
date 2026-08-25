@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Carrito - ACGames.com</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+
+    <link rel="stylesheet" type="text/css" href="css/estilo.css">
+    <link rel="stylesheet" type="text/css" href="css/carrito.css">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+</head>
+
+<body>
+    <mi-cabecera></mi-cabecera>
+
+    <main class="container my-4">
+        <h1 class="mb-4">Carrito de la compra</h1>
+
+        <div id="mensaje-carrito" class="alert" style="display: none;"></div>
+
+        <div class="table-responsive mb-4">
+            <table class="table table-bordered align-middle">
+                <thead class="table-light">
+                    <tr>
+                        <th>Producto</th>
+                        <th>Precio</th>
+                        <th>Cantidad</th>
+                        <th>Subtotal</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+
+                <tbody id="cart-items-body">
+                </tbody>
+            </table>
+        </div>
+
+        <section class="border rounded p-4 mb-4">
+            <h2 class="mb-3">Datos de envío y pago</h2>
+
+            <div class="row g-3">
+                <div class="col-12">
+                    <label for="direccion-envio" class="form-label">Dirección de envío *</label>
+                    <input type="text" id="direccion-envio" class="form-control" maxlength="255"
+                        placeholder="Calle, número, población, provincia y código postal">
+                    <div class="form-text">
+                        Esta será la dirección que aparecerá en el resguardo del pedido. Puedes modificarla antes de finalizar la compra.
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <label for="forma-pago" class="form-label">Forma de pago *</label>
+                    <select id="forma-pago" class="form-select">
+                        <option value="">Selecciona una forma de pago</option>
+                        <option value="tarjeta">Tarjeta de crédito</option>
+                        <option value="transferencia">Transferencia bancaria</option>
+                    </select>
+                </div>
+
+                <div class="col-md-6">
+                    <label for="tarjeta-guardada" class="form-label">Tarjeta guardada</label>
+                    <input type="text" id="tarjeta-guardada" class="form-control" readonly
+                        placeholder="No hay tarjeta guardada">
+                </div>
+
+                <div class="col-md-6">
+                    <label for="titular-pago" class="form-label">Titular de la tarjeta</label>
+                    <input type="text" id="titular-pago" class="form-control" maxlength="128"
+                        placeholder="Nombre y apellidos">
+                </div>
+
+                <div class="col-md-6">
+                    <label for="numero-tarjeta" class="form-label">Nueva tarjeta</label>
+                    <input type="text" id="numero-tarjeta" class="form-control" maxlength="19"
+                        inputmode="numeric" placeholder="0000 0000 0000 0000">
+                    <div class="form-text">
+                        Déjalo vacío si quieres usar la tarjeta guardada. Si introduces una nueva, solo se guardarán los últimos 4 dígitos.
+                    </div>
+                </div>
+
+                <div class="col-12">
+                    <div class="alert alert-info mb-0">
+                        Si eliges transferencia, no es necesario rellenar los datos de tarjeta.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="resguardo-compra" class="border rounded p-4 mb-4" style="display: none;">
+            <h2 class="mb-3">Resguardo de compra</h2>
+
+            <div id="contenido-resguardo">
+            </div>
+        </section>
+
+        <div class="d-flex justify-content-between align-items-center">
+            <strong>Total: <span id="cart-total">0 €</span></strong>
+
+            <div class="d-flex gap-2">
+                <button id="clear-cart" type="button" class="btn btn-danger">
+                    Vaciar carrito
+                </button>
+
+                <button id="checkout-cart" type="button" class="btn btn-success">
+                    Finalizar compra
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <mi-pie-pagina></mi-pie-pagina>
+
+    <script src="js/cabecera.js"></script>
+    <script src="js/pie.js"></script>
+    <script src="js/carrito.js"></script>
+    <script src="js/traductor.js"></script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

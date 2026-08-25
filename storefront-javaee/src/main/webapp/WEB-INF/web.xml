@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+         https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+  <display-name>ACGames</display-name>
+
+  <filter>
+    <filter-name>AuthFilter</filter-name>
+    <filter-class>tienda.AuthFilter</filter-class>
+  </filter>
+
+  <filter-mapping>
+    <filter-name>AuthFilter</filter-name>
+    <url-pattern>/procesar-pedido.html</url-pattern>
+  </filter-mapping>
+
+  <filter-mapping>
+    <filter-name>AuthFilter</filter-name>
+    <url-pattern>/obtener-pedidos.html</url-pattern>
+  </filter-mapping>
+
+  <filter-mapping>
+    <filter-name>AuthFilter</filter-name>
+    <url-pattern>/obtener-detalle-pedido.html</url-pattern>
+  </filter-mapping>
+
+  <filter-mapping>
+    <filter-name>AuthFilter</filter-name>
+    <url-pattern>/cancelar-pedido.html</url-pattern>
+  </filter-mapping>
+
+  <filter-mapping>
+    <filter-name>AuthFilter</filter-name>
+    <url-pattern>/actualizar-usuario.html</url-pattern>
+  </filter-mapping>
+
+  <filter-mapping>
+    <filter-name>AuthFilter</filter-name>
+    <url-pattern>/cambiar-clave.html</url-pattern>
+  </filter-mapping>
+
+  <filter-mapping>
+    <filter-name>AuthFilter</filter-name>
+    <url-pattern>/actualizar-pago-usuario.html</url-pattern>
+  </filter-mapping>
+
+  <filter-mapping>
+    <filter-name>AuthFilter</filter-name>
+    <url-pattern>/cancelar-producto-pedido.html</url-pattern>
+  </filter-mapping>
+
+  <servlet>
+    <servlet-name>ObtenerProductos</servlet-name>
+    <servlet-class>tienda.ObtenerProductos</servlet-class>
+  </servlet>
+
+  <servlet>
+    <servlet-name>Login</servlet-name>
+    <servlet-class>tienda.Login</servlet-class>
+  </servlet>
+
+  <servlet>
+    <servlet-name>Registro</servlet-name>
+    <servlet-class>tienda.Registro</servlet-class>
+  </servlet>
+
+  <servlet>
+    <servlet-name>ProcesarPedido</servlet-name>
+    <servlet-class>tienda.ProcesarPedido</servlet-class>
+  </servlet>
+
+  <servlet>
+    <servlet-name>ObtenerPedidos</servlet-name>
+    <servlet-class>tienda.ObtenerPedidos</servlet-class>
+  </servlet>
+
+  <servlet>
+    <servlet-name>ObtenerDetallePedido</servlet-name>
+    <servlet-class>tienda.ObtenerDetallePedido</servlet-class>
+  </servlet>
+
+  <servlet>
+    <servlet-name>CancelarPedido</servlet-name>
+    <servlet-class>tienda.CancelarPedido</servlet-class>
+  </servlet>
+
+  <servlet>
+    <servlet-name>ActualizarUsuario</servlet-name>
+    <servlet-class>tienda.ActualizarUsuario</servlet-class>
+  </servlet>
+
+  <servlet>
+    <servlet-name>CambiarClave</servlet-name>
+    <servlet-class>tienda.CambiarClave</servlet-class>
+  </servlet>
+
+  <servlet>
+    <servlet-name>GuardarMensajeContacto</servlet-name>
+    <servlet-class>tienda.GuardarMensajeContacto</servlet-class>
+  </servlet>
+
+  <servlet>
+    <servlet-name>ActualizarPagoUsuario</servlet-name>
+    <servlet-class>tienda.ActualizarPagoUsuario</servlet-class>
+  </servlet>
+
+  <servlet>
+    <servlet-name>CancelarProductoPedido</servlet-name>
+    <servlet-class>tienda.CancelarProductoPedido</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>ObtenerProductos</servlet-name>
+    <url-pattern>/obtener-productos.html</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>Login</servlet-name>
+    <url-pattern>/login.html</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>Registro</servlet-name>
+    <url-pattern>/registro.html</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>ProcesarPedido</servlet-name>
+    <url-pattern>/procesar-pedido.html</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>ObtenerPedidos</servlet-name>
+    <url-pattern>/obtener-pedidos.html</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>ObtenerDetallePedido</servlet-name>
+    <url-pattern>/obtener-detalle-pedido.html</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>CancelarPedido</servlet-name>
+    <url-pattern>/cancelar-pedido.html</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>ActualizarUsuario</servlet-name>
+    <url-pattern>/actualizar-usuario.html</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>CambiarClave</servlet-name>
+    <url-pattern>/cambiar-clave.html</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>GuardarMensajeContacto</servlet-name>
+    <url-pattern>/guardar-mensaje-contacto.html</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>ActualizarPagoUsuario</servlet-name>
+    <url-pattern>/actualizar-pago-usuario.html</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+    <servlet-name>CancelarProductoPedido</servlet-name>
+    <url-pattern>/cancelar-producto-pedido.html</url-pattern>
+  </servlet-mapping>
+
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+  </welcome-file-list>
+</web-app>
